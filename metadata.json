@@ -1,0 +1,6 @@
+{
+  "name": "Code Alpha Data Science Workspace",
+  "description": "An interactive, fully featured learning workspace and training simulator for Code Alpha's Data Science Internship, featuring interactive analytics, regression models, exploratory analysis, forecasting, sentiment engines, and submission tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

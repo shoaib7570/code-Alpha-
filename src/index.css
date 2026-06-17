@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Ensure high-contrast and beautiful selection highlights globally */
+::selection {
+  background-color: #4f46e5 !important; /* Elegant Indigo 605 */
+  color: #ffffff !important;           /* High contrast white text */
+}
+
+::-moz-selection {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+}
